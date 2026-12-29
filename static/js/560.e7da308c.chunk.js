@@ -1,0 +1,2 @@
+"use strict";(self.webpackChunkmy_portfolio=self.webpackChunkmy_portfolio||[]).push([[560],{560:(e,r,o)=>{o.r(r),o.d(r,{default:()=>t});o(43);var s=o(579);const t=()=>(0,s.jsx)("footer",{className:"footer-area",children:(0,s.jsx)("div",{className:"container text-center",children:(0,s.jsx)("p",{children:"Copyright \xa9 2027. A Changing World Needs a Stronger Defense."})})})}}]);
+//# sourceMappingURL=560.e7da308c.chunk.js.map

@@ -196,9 +196,8 @@ section {
 
 .template-wrapper {
     box-shadow: 0px 0px 50px 0px rgba(0, 0, 0, 0.2);
-    margin: 50px;
+    margin: 0;
     position: relative;
-    border-radius: 15px;
     overflow: hidden
 }
 
